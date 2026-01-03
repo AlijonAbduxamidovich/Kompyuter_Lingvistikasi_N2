@@ -1,0 +1,1 @@
+# Kompyuter_Lingvistikasi_N2
